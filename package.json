@@ -17,7 +17,7 @@
     "url": "https://github.com/mschuchard/linter-packer-validate/issues"
   },
   "engines": {
-    "pulsar": ">=1.0.0"
+    "pulsar": ">=1.131.0"
   },
   "providedServices": {
     "linter": {
