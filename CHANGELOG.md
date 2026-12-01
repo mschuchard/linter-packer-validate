@@ -1,6 +1,7 @@
 ### (Next)
 - Improve package activation.
 - Improvde stdlin lint detection.
+- Fix environment variable handling.
 
 node.js 15 --> replaceall
 ok_hcl_packer_col_info_error.pkr.hcl parsing line info early and missing actual line/col info because validate now displays incorrect line number before correct line number
