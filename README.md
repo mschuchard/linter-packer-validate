@@ -11,6 +11,6 @@ Packer >= 1.7.0 is required to be installed before using this. If your version i
 All testing is performed with the latest stable version of Pulsar. Any version of Atom or any pre-release version of Pulsar is not supported.
 
 ### Usage
-- All JSON files with a proper `.pkr.json` extension, or HCL files with a proper `.pkr.hcl` extension, will be linted with this linter. Be aware of this in case you have a non-Packer JSON or HCL file with this characteristic. Also be aware of this in case you have a typo in the template file extension, since this linter will then not trigger.
-- JSON template support is currently deprecated as of package version 1.5.0. It may function correctly, but it is no longer acceptance tested in this package. Users are encouraged to follow the Hashicorp recommendation to upgrade their templates to HCL2 as soon as possible.
+- All HCL files with a proper `.pkr.hcl` extension will be linted with this linter. Be aware of this in case you have a non-Packer HCL file with this characteristic. Also be aware of this in case you have a typo in the template file extension, since this linter will then not trigger.
+- JSON template support is unsupported as of package version 1.6.0. Users are encouraged to follow the Hashicorp recommendation to upgrade their templates to HCL2 as soon as possible.
 - There is an option to lint the directory containing the open file. This is primarily to support modern versions and usage of Packer with proper filenames and directory organization. Older versions of Packer, and deprecated Packer usage and directory organizations, will be largely incompatible with this feature. It is heavily recommended that anyone developing with modern Packer usage and organization enable this config option.
